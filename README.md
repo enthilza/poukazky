@@ -34,6 +34,19 @@ Stĺpec **CIAR KÓD** je voliteľný. Na veľkosti písmen nezáleží. K dispoz
 - Pred väčšou sériou vyskúšajte jeden hárok. Pri obojstrannej tlači zvoľte správnu hranu otáčania. Menšiu odchýlku zadnej strany vyrovnáte posunom X a Y.
 - Pri tlači z PDF použite skutočnú veľkosť (100 %).
 
+## Ako zarovnať obe strany
+
+1. Kliknite mimo polí poukážky. Vpravo v časti **Obojstranná tlač** nastavte hranu otáčania a pri prvej skúške oba posuny na nulu.
+2. V časti **Kalibračný hárok** vyberte **Tlačiť** alebo **PDF**. Stačí jeden list A4 vytlačený obojstranne pri mierke 100 %. Na líci skontrolujte pravítkom úsečku s dĺžkou 100 mm.
+3. Držte hárok rubom k sebe proti svetlu. Od stredu krúžku odčítajte polohu presvitajúceho kríža. Každý dielik je 1 mm. Vľavo a hore sú záporné hodnoty.
+4. Odchýlku pripočítajte k hodnotám **Posun X** a **Posun Y**. Ak je krúžok 1 mm vpravo a 1 mm nižšie ako kríž, znížte obe hodnoty o 1 mm. Zadať môžete aj desatiny milimetra. Skúšku zopakujte a šablónu uložte.
+
+Posun mení iba rub. Ak sa odchýlky v jednotlivých rohoch výrazne líšia, skontrolujte mierku a vedenie papiera v tlačiarni. Jedným posunom sa nedá odstrániť pootočenie ani zmena mierky.
+
+## Pozadie polí
+
+Kliknutím na text, čiarový kód alebo QR kód zobrazíte voľbu **Priehľadné pozadie**. Nové polia sú priehľadné. V starších šablónach sa zachová biela plocha pod kódmi. Na tmavom alebo vzorovanom obrázku priehľadnosť kódu vypnite, aby aj okolo neho zostalo čisté biele miesto. Pred tlačou série vyskúšajte načítanie vytlačeného kódu.
+
 ## Aktualizácie a súkromie
 
 Údaje z CSV a obrázky sa spracúvajú lokálne. Šablóna obsahuje pozadia, názvy použitých polí a nastavenia návrhu. Riadky CSV zostávajú v samostatnom súbore.
