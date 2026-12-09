@@ -12,7 +12,7 @@ Aplikácia funguje na Windows 10 od verzie 2004 a na Windows 11. Stačí uloži�
 2. V paneli **Poukážka** vyberte formát alebo zadajte vlastnú šírku a výšku v milimetroch. Tlačidlom medzi nimi prehodíte orientáciu.
 3. Na kartách **Predná** a **Zadná** vyberte pozadie vo formáte PNG, JPG alebo BMP. Pri prázdnej zadnej strane bude tlač jednostranná.
 4. Kliknite na **Načítať CSV**. Presuňte polia zo zoznamu na požadované miesto. Jedno pole môžete použiť viackrát.
-5. Pomocou šípok skontrolujte jednotlivé záznamy. V režime **Náhľad A4** si prezrite celé hárky.
+5. Tlačidlom **Polia** vpravo hore zobrazíte zoznam umiestnených polí na oboch stranách. Pomocou šípok skontrolujte jednotlivé záznamy. V režime **Náhľad A4** si prezrite celé hárky.
 6. Zvoľte **Tlačiť** alebo **Export PDF**. Tlačidlom **Uložiť** si odložíte šablónu aj s obrázkami. Pri ďalšom použití načítajte nové CSV s rovnakými názvami polí.
 
 ## Príklad CSV
@@ -37,7 +37,7 @@ Stĺpec **CIAR KÓD** je voliteľný. Na veľkosti písmen nezáleží. K dispoz
 ## Ako zarovnať obe strany
 
 1. Kliknite mimo polí poukážky. Vpravo v časti **Obojstranná tlač** nastavte hranu otáčania a pri prvej skúške oba posuny na nulu.
-2. V časti **Kalibračný hárok** vyberte **Tlačiť** alebo **PDF**. Stačí jeden list A4 vytlačený obojstranne pri mierke 100 %. Na líci skontrolujte pravítkom úsečku s dĺžkou 100 mm.
+2. V časti **Kalibračný hárok** (pri nízkom okne **Kalibrácia**) vyberte **Tlačiť** alebo **PDF**. Stačí jeden list A4 vytlačený obojstranne pri mierke 100 %. Na líci skontrolujte pravítkom úsečku s dĺžkou 100 mm.
 3. Držte hárok rubom k sebe proti svetlu. Od stredu krúžku odčítajte polohu presvitajúceho kríža. Každý dielik je 1 mm. Vľavo a hore sú záporné hodnoty.
 4. Odchýlku pripočítajte k hodnotám **Posun X** a **Posun Y**. Ak je krúžok 1 mm vpravo a 1 mm nižšie ako kríž, znížte obe hodnoty o 1 mm. Zadať môžete aj desatiny milimetra. Skúšku zopakujte a šablónu uložte.
 
@@ -52,5 +52,7 @@ Kliknutím na text, čiarový kód alebo QR kód zobrazíte voľbu **Priehľadn�
 Údaje z CSV a obrázky sa spracúvajú lokálne. Šablóna obsahuje pozadia, názvy použitých polí a nastavenia návrhu. Riadky CSV zostávajú v samostatnom súbore.
 
 Aplikácia kontroluje nové vydania na GitHube. Aktualizáciu nainštaluje po vašom potvrdení. Pred výmenou súboru overí podpis manifestu RSA-3072, SHA-256, veľkosť, verziu a spustenie novej aplikácie. Windows môže pri prvom spustení zobraziť upozornenie SmartScreen, keďže EXE nemá podpis Authenticode.
+
+Ak Windows dočasne zamkne súbor, aktualizátor od verzie 1.0.2 opakuje výmenu až 10 sekúnd. Prechod zo staršej verzie ešte zabezpečuje pôvodný aktualizátor. Ak zlyhá, zatvorte všetky spustené kópie aplikácie a nahraďte pôvodný súbor [najnovším poukazky.exe](https://github.com/enthilza/poukazky/releases/latest/download/poukazky.exe).
 
 Tento repozitár slúži na distribúciu aplikácie a jej aktualizácií.
