@@ -65,6 +65,19 @@ Kliknite na umiestnený text alebo kód a stlačte **Delete**. Odstráni sa len 
 
 ## Ako zarovnať obe strany
 
+Tlačidlo **Kompenzácia** v hornej lište je dostupné aj pri označenom poli. Posúva celú zadnú stranu od jej horného ľavého rohu. Pozerajte sa na papier zadnou stranou k sebe.
+
+| Nastavenie | Kladná hodnota (+) | Záporná hodnota (−) |
+|---|---|---|
+| X · vodorovne | Doprava | Doľava |
+| Y · zvislo | Nadol | Hore |
+
+Zadajte milimetre, napríklad `−1,5` a `+0,8`, alebo použite tlačidlá po **0,1 mm**. **Vynulovať** nastaví oba posuny na nulu. **Použiť** potvrdí zmenu, **Zrušiť** zachová pôvodné nastavenie. Kompenzácia sa prejaví v náhľade A4, PDF aj tlači a uloží sa spolu so šablónou.
+
+Ak je rub oproti lícu o 1 mm vpravo a o 1 mm nižšie, znížte obe aktuálne hodnoty o 1 mm. Pri pôvodných nulách teda zadajte X = −1 a Y = −1. Predná strana sa neposunie.
+
+Na presné meranie použite kalibračný hárok.
+
 1. Kliknite mimo polí poukážky. Vpravo v časti **Obojstranná tlač** nastavte hranu otáčania a pri prvej skúške oba posuny na nulu.
 2. V časti **Kalibračný hárok** (pri nízkom okne **Kalibrácia**) vyberte **Tlačiť** alebo **PDF**. Stačí jeden list A4 vytlačený obojstranne pri mierke 100 %. Na líci skontrolujte pravítkom úsečku s dĺžkou 100 mm.
 3. Držte hárok rubom k sebe proti svetlu. Od stredu krúžku odčítajte polohu presvitajúceho kríža. Každý dielik je 1 mm. Vľavo a hore sú záporné hodnoty.
