@@ -8,6 +8,8 @@ Aplikácia funguje na Windows 10 od verzie 2004 a na Windows 11. Stačí uloži�
 
 ## Prvá poukážka
 
+Rozhranie má nepriehľadnú modro-žltú schému. Tlačidlom v záhlaví prepnete medzi tmavou modrou a svetlou bledomodrou so žltými prvkami.
+
 1. Kliknite na **Ukážka** a prezrite si vzorovú sériu. Tlačidlom **Nová** začnete vlastný návrh.
 2. V paneli **Poukážka** vyberte formát alebo zadajte vlastnú šírku a výšku v milimetroch. Tlačidlom medzi nimi prehodíte orientáciu.
 3. Na kartách **Predná** a **Zadná** vyberte pozadie vo formáte PNG, JPG alebo BMP. Pri prázdnej zadnej strane bude tlač jednostranná.
