@@ -11,11 +11,11 @@ Aplikácia funguje na Windows 10 od verzie 2004 a na Windows 11. Stačí uloži�
 1. Kliknite na **Ukážka** a prezrite si vzorovú sériu. Tlačidlom **Nová** začnete vlastný návrh.
 2. V paneli **Poukážka** vyberte formát alebo zadajte vlastnú šírku a výšku v milimetroch. Tlačidlom medzi nimi prehodíte orientáciu.
 3. Na kartách **Predná** a **Zadná** vyberte pozadie vo formáte PNG, JPG alebo BMP. Pri prázdnej zadnej strane bude tlač jednostranná.
-4. Kliknite na **Načítať CSV**. Presuňte polia zo zoznamu na požadované miesto. Jedno pole môžete použiť viackrát.
+4. Kliknite na **Načítať CSV**. V okne **Stĺpce z CSV** nastavte hlavičku, vyberte stĺpce a potvrďte **Použiť výber**. Vybrané polia presuňte zo zoznamu na požadované miesto. Jedno pole môžete použiť viackrát.
 5. Tlačidlom **Polia** vpravo hore zobrazíte zoznam umiestnených polí na oboch stranách. Pomocou šípok skontrolujte jednotlivé záznamy. V režime **Náhľad A4** si prezrite celé hárky.
-6. Zvoľte **Tlačiť** alebo **Export PDF**. Tlačidlom **Uložiť** si odložíte šablónu aj s obrázkami. Pri ďalšom použití načítajte nové CSV s rovnakými názvami polí.
+6. Zvoľte **Tlačiť** alebo **Export PDF**. Tlačidlom **Uložiť** si odložíte šablónu aj s obrázkami, výberom stĺpcov a typmi kódov. Pri ďalšom použití zachovajte názvy stĺpcov v CSV. Ak nemáte hlavičku, zachovajte poradie stĺpcov.
 
-## Príklad CSV
+## CSV s hlavičkou
 
 ```csv
 Číslo;Hodnota;Meno a priezvisko;CIAR KÓD;Platnosť
@@ -23,9 +23,32 @@ Aplikácia funguje na Windows 10 od verzie 2004 a na Windows 11. Stačí uloži�
 000002;50 €;Peter Kováč;8584027341411;31. 12. 2027
 ```
 
-Prvý riadok obsahuje jedinečné názvy polí. Každý ďalší riadok vytvorí jednu poukážku. Použiť môžete bodkočiarku, čiarku alebo tabulátor a kódovanie UTF-8 alebo Windows-1250.
+Nechajte zapnuté **Prvý riadok obsahuje názvy stĺpcov**. V prvom riadku musia byť jedinečné názvy polí. Každý ďalší riadok vytvorí jednu poukážku. Použiť môžete bodkočiarku, čiarku alebo tabulátor a kódovanie UTF-8 alebo Windows-1250.
 
-Stĺpec **CIAR KÓD** je voliteľný. Na veľkosti písmen nezáleží. K dispozícii sú EAN-13, EAN-8, Code 128, Code 39, Interleaved 2 of 5 a QR Code. Pri EAN zadajte aj kontrolnú číslicu. Chybné hodnoty zastavia tlač aj export. Hlásenie ukáže čísla prvých chybných riadkov.
+Pre **CIAR KÓD** sa automaticky predvolí EAN-13 bez ohľadu na veľkosť písmen. Túto voľbu môžete zmeniť alebo vypnúť. Kód môže obsahovať ktorýkoľvek stĺpec.
+
+## CSV bez hlavičky
+
+Skopírujte oba riadky do textového súboru, uložte ho v UTF-8 ako `skuska.csv` a otvorte cez **Načítať CSV**.
+
+```csv
+000123;8584027341404;Žltá poukážka;Jana;interné
+000124;8584027341411;Druhý kus;Peter;iné
+```
+
+Vypnite **Prvý riadok obsahuje názvy stĺpcov**. V náhľade sa zobrazia dva záznamy. Vyskúšajte tieto nastavenia.
+
+| Stĺpec | Použiť | Čiarový kód | Typ kódu |
+|---|---|---|---|
+| 1 | Áno | Áno | Code 128 |
+| 2 | Áno | Áno | EAN-13 |
+| 3 | Áno | Áno | QR Code |
+| 4 | Áno | Nie | Text s menom |
+| 5 | Nie | Nie | Vynechaný |
+
+Kliknite na **Použiť výber**. Štyri polia môžete potiahnuť na líce alebo rub. Cez **Vybrať stĺpce** upravíte nastavenia aj po importe. Typ kódu platí pre všetky výskyty daného stĺpca na oboch stranách.
+
+Na výber sú EAN-13, EAN-8, Code 128, Code 39, Interleaved 2 of 5 a QR Code. Pri EAN zadajte aj kontrolnú číslicu. Chybné hodnoty zastavia tlač aj export. Hlásenie uvedie riadok, stĺpec a typ kódu.
 
 ## Tlač na A4
 
