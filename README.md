@@ -50,6 +50,10 @@ Kliknite na **Použiť výber**. Štyri polia môžete potiahnuť na líce alebo
 
 Na výber sú EAN-13, EAN-8, Code 128, Code 39, Interleaved 2 of 5 a QR Code. Pri EAN zadajte aj kontrolnú číslicu. Chybné hodnoty zastavia tlač aj export. Hlásenie uvedie riadok, stĺpec a typ kódu.
 
+## Odstránenie poľa
+
+Kliknite na umiestnený text alebo kód a stlačte **Delete**. Odstráni sa len označený výskyt. Rovnaký stĺpec môžete vložiť viackrát na prednú aj zadnú stranu. Pri úprave hodnôt v nastaveniach kláves Delete upravuje vstup.
+
 ## Tlač na A4
 
 - V ponuke sú platobná karta, pôvodná poukážka, dve vizitky, A7, A6, A5, DL, fotografia 10 × 15 cm a štvorec 10 × 10 cm.
